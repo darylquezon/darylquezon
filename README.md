@@ -19,11 +19,6 @@ I'm a full-stack web developer who strives to build high-quality web experiences
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-**Testing**
-
-![PHPUnit](https://img.shields.io/badge/PHPUnit-3B76C3?style=for-the-badge&logo=php&logoColor=white)
-![Pest](https://img.shields.io/badge/Pest-29BC91?style=for-the-badge&logo=pest&logoColor=white)
-
 ## What I'm working on
 
 - Internal web apps at work (Next.js, Laravel, TypeScript)
