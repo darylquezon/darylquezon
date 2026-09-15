@@ -1,7 +1,6 @@
-# Daryl Quezon
+# Hi, I'm Daryl👋
 
-Full-stack web developer in Cebu, Philippines. I work on both halves of a web app:
-the database and API in Laravel, and the interface in Next.js.
+I'm a full-stack web developer who strives to build high-quality web experiences through clean, maintainable code and thoughtful design. I'm currently working full-time as an IT Audit Programmer.
 
 ## Tech stack
 
@@ -19,6 +18,11 @@ the database and API in Laravel, and the interface in Next.js.
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
+**Testing**
+
+![PHPUnit](https://img.shields.io/badge/PHPUnit-3B76C3?style=for-the-badge&logo=php&logoColor=white)
+![Pest](https://img.shields.io/badge/Pest-29BC91?style=for-the-badge&logo=pest&logoColor=white)
+
 ## What I'm working on
 
 - Apps with a Next.js frontend talking to a Laravel API
@@ -27,7 +31,7 @@ the database and API in Laravel, and the interface in Next.js.
 
 ## Get in touch
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-dquezon.com-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.dquezon.com/)
+[![Website](https://img.shields.io/badge/Website-dquezon.com-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.dquezon.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dquezon/)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/drylqzon)
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://web.facebook.com/daryl.quezon)
