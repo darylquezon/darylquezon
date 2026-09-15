@@ -21,7 +21,7 @@ I'm a full-stack web developer who strives to build high-quality web experiences
 
 ## What I'm working on
 
-- Internal web apps at work (Next.js, Laravel, TypeScript)
+- Internal web apps at work
 
 ## Get in touch
 
