@@ -8,6 +8,7 @@ I'm a full-stack web developer who strives to build high-quality web experiences
 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Inertia.js](https://img.shields.io/badge/Inertia.js-9553E9?style=for-the-badge&logo=inertia&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white)
@@ -25,9 +26,7 @@ I'm a full-stack web developer who strives to build high-quality web experiences
 
 ## What I'm working on
 
-- Apps with a Next.js frontend talking to a Laravel API
-- Writing more of my JavaScript in TypeScript
-- Building interfaces with Tailwind CSS and shadcn/ui
+- Internal web apps at work (Next.js, Laravel, TypeScript)
 
 ## Get in touch
 
@@ -35,4 +34,4 @@ I'm a full-stack web developer who strives to build high-quality web experiences
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dquezon/)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/drylqzon)
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://web.facebook.com/daryl.quezon)
-[![Email](https://img.shields.io/badge/Email-me@dquezon.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:me@dquezon.com)
+[![Email](https://img.shields.io/badge/Email-contact@dquezon.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@dquezon.com)
