@@ -1,10 +1,10 @@
-# Hi, I'm Daryl👋
+# Hi, I'm Daryl 👋
 
-I'm a full-stack web developer who strives to build high-quality web experiences through clean, maintainable code and thoughtful design. I'm currently working full-time as an IT Audit Programmer.
+- 💼 Full-time **IT Audit Programmer**, building internal web apps
+- 🧩 I work across the whole stack, from the database and API to the interface
+- 🌐 More about me at [dquezon.com](https://www.dquezon.com/)
 
-## Tech stack
-
-**Frontend**
+## 🛠️ Tech stack
 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
@@ -13,20 +13,14 @@ I'm a full-stack web developer who strives to build high-quality web experiences
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white)
 
-**Backend**
-
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-## What I'm working on
+## 📫 Get in touch
 
-- Internal web apps at work
+I'm open to chatting about web development, side projects, or collaboration.
 
-## Get in touch
-
-[![Website](https://img.shields.io/badge/Website-dquezon.com-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.dquezon.com/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dquezon/)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/drylqzon)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://web.facebook.com/daryl.quezon)
+[![X](https://img.shields.io/badge/X-@drylqzon-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/drylqzon)
+[![Facebook](https://img.shields.io/badge/Facebook-daryl.quezon-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/daryl.quezon)
 [![Email](https://img.shields.io/badge/Email-contact@dquezon.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@dquezon.com)
