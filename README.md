@@ -4,12 +4,6 @@
 </p>
 
 <p align="center">
-  <a href="https://www.dquezon.com/">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=800&color=9553E9&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Daryl+%F0%9F%91%8B;I+build+full-stack+web+apps;Database+%E2%86%92+API+%E2%86%92+Interface;Laravel+%2B+React+%2B+Next.js+%E2%9D%A4%EF%B8%8F" alt="Typing intro" />
-  </a>
-</p>
-
-<p align="center">
   <a href="https://www.dquezon.com/"><img src="https://img.shields.io/badge/dquezon.com-000000?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a>
   <img src="https://img.shields.io/badge/Cebu%2C%20Philippines-0038A8?style=flat-square&logo=googlemaps&logoColor=white" alt="Location" />
   <img src="https://komarev.com/ghpvc/?username=darylquezon&style=flat-square&color=9553E9&label=Profile+views" alt="Profile views" />
@@ -17,36 +11,33 @@
 
 ---
 
-### 🧑‍💻 About me
-
-```ts
-const daryl = {
-  location:   "Cebu, Philippines 🇵🇭",
-  doing:      "Building web apps end to end",
-  stack:      "Database → API → Interface",
-  frontend:   ["Next.js", "React", "TypeScript", "Tailwind CSS"],
-  backend:    ["Laravel", "PHP", "MySQL"],
-  enjoys:     "Turning messy workflows into clean, fast tools",
-  openTo:     ["Side projects", "Collaboration", "Talking web dev"],
-};
-```
-
 ### 🛠️ Tech stack
 
-<table>
-  <tr>
-    <td align="center" width="110"><b>Frontend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind&theme=dark" alt="Frontend stack" /></td>
-  </tr>
-  <tr>
-    <td align="center" width="110"><b>Backend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=laravel,php,mysql&theme=dark" alt="Backend stack" /></td>
-  </tr>
-  <tr>
-    <td align="center" width="110"><b>Tools</b></td>
-    <td><img src="https://skillicons.dev/icons?i=git,github,vscode,vercel&theme=dark" alt="Tools" /></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,laravel,php,mysql,git,github,vscode,vercel&theme=dark&perline=11" alt="Tech stack icons" />
+  </a>
+</p>
+
+<p align="center"><sub><b>FRONTEND</b></sub><br />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
+</p>
+
+<p align="center"><sub><b>BACKEND</b></sub><br />
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+</p>
+
+<p align="center"><sub><b>TOOLS</b></sub><br />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+</p>
 
 ### 📊 GitHub stats
 
