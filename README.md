@@ -1,11 +1,11 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF2D20,50:9553E9,100:06B6D4&height=200&section=header&text=Daryl%20Quezon&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=IT%20Audit%20Programmer%20%C2%B7%20Full-Stack%20Developer&descAlignY=58&descSize=18&animation=fadeIn" alt="Daryl Quezon" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF2D20,50:9553E9,100:06B6D4&height=200&section=header&text=Daryl%20Quezon&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Web%20Developer&descAlignY=58&descSize=18&animation=fadeIn" alt="Daryl Quezon" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://www.dquezon.com/">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=800&color=9553E9&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Daryl+%F0%9F%91%8B;I+build+internal+web+apps+for+IT+Audit;Database+%E2%86%92+API+%E2%86%92+Interface;Laravel+%2B+React+%2B+Inertia.js+%E2%9D%A4%EF%B8%8F" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=800&color=9553E9&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Daryl+%F0%9F%91%8B;I+build+full-stack+web+apps;Database+%E2%86%92+API+%E2%86%92+Interface;Laravel+%2B+React+%2B+Next.js+%E2%9D%A4%EF%B8%8F" alt="Typing intro" />
   </a>
 </p>
 
@@ -21,13 +21,13 @@
 
 ```ts
 const daryl = {
-  role:      "IT Audit Programmer",
-  company:   "MLhuillier Financial Services Inc.",
-  location:  "Cebu, Philippines 🇵🇭",
-  focus:     ["Internal web apps", "Full-stack, from DB to UI"],
-  currently: "Building things with Laravel, React & Inertia.js",
-  askMeAbout:["Laravel", "React", "Tailwind", "shadcn/ui"],
-  openTo:    "Chatting about web dev, side projects & collaboration",
+  location:   "Cebu, Philippines 🇵🇭",
+  doing:      "Building web apps end to end",
+  stack:      "Database → API → Interface",
+  frontend:   ["Next.js", "React", "TypeScript", "Tailwind CSS"],
+  backend:    ["Laravel", "PHP", "MySQL"],
+  enjoys:     "Turning messy workflows into clean, fast tools",
+  openTo:     ["Side projects", "Collaboration", "Talking web dev"],
 };
 ```
 
@@ -36,12 +36,7 @@ const daryl = {
 <table>
   <tr>
     <td align="center" width="110"><b>Frontend</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind&theme=dark" alt="Frontend stack" />
-      &nbsp;
-      <img src="https://img.shields.io/badge/Inertia.js-9553E9?style=for-the-badge&logo=inertia&logoColor=white" height="48" alt="Inertia.js" />
-      <img src="https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white" height="48" alt="shadcn/ui" />
-    </td>
+    <td><img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind&theme=dark" alt="Frontend stack" /></td>
   </tr>
   <tr>
     <td align="center" width="110"><b>Backend</b></td>
