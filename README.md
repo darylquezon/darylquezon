@@ -61,8 +61,7 @@
 
 <p align="center">
   <a href="https://x.com/drylqzon"><img src="https://img.shields.io/badge/X-@drylqzon-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <a href="https://www.facebook.com/daryl.quezon"><img src="https://img.shields.io/badge/Facebook-daryl.quezon-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
-  <a href="mailto:me@dquezon.com"><img src="https://img.shields.io/badge/Email-me@dquezon.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.facebook.com/daryl.quezon"><img src="https://img.shields.io/badge/Facebook-daryl.quezon-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
 </p>
 
 <!-- Footer -->
