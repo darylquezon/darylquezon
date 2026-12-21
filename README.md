@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF2D20,50:9553E9,100:06B6D4&height=200&section=header&text=Daryl%20Quezon&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Web%20Developer&descAlignY=58&descSize=18&animation=fadeIn" alt="Daryl Quezon" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1A1B27,100:2A1B4A&height=170&section=header&text=Daryl%20Quezon&fontSize=58&fontColor=9553E9&fontAlignY=42&desc=Full-Stack%20Web%20Developer&descAlignY=70&descSize=18&animation=fadeIn" alt="Daryl Quezon" width="100%" />
 </p>
 
 <p align="center">
@@ -46,5 +46,5 @@
 
 <!-- Footer -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:9553E9,100:FF2D20&height=120&section=footer" alt="" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2A1B4A,100:1A1B27&height=60&section=footer&text=Thanks%20for%20stopping%20by&fontSize=18&fontColor=9553E9&fontAlignY=55&animation=fadeIn" alt="Thanks for stopping by" width="100%" />
 </p>
