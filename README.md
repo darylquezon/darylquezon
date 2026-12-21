@@ -22,7 +22,7 @@
 ### 📊 GitHub stats
 
 <p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=darylquezon&theme=tokyonight" alt="Profile details" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=darylquezon&theme=tokyonight&title_color=ED2939&icon_color=ED2939&chart_color=ED2939&text_color=E6EDF3" alt="Profile details" />
 </p>
 
 <p align="center">
